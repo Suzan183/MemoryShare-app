@@ -1,0 +1,86 @@
+{
+  "memories": [
+    {
+      "id": "1",
+      "title": "Trip to Paris",
+      "description": "Exploring the city of lights and enjoying French cuisine.",
+      "tag": "Vacation",
+      "date": "2025-09-18",
+      "location": "Paris",
+      "imageUrl": "https://raw.githubusercontent.com/Suzan183/MemoryShare-img/f21a780d6f2d2f62c57865550298cb96b59c4428/1.jpg",
+      "lat": 48.8566,
+      "lng": 2.3522
+    },
+    {
+      "id": "2",
+      "title": "Family Reunion",
+      "description": "Gathering with loved ones for a memorable day.",
+      "tag": "Family",
+      "date": "2025-10-12",
+      "location": "London",
+      "imageUrl": "https://raw.githubusercontent.com/Suzan183/MemoryShare-img/f21a780d6f2d2f62c57865550298cb96b59c4428/2.jpg",
+      "lat": 51.5074,
+      "lng": -0.1278
+    },
+    {
+      "id": "3",
+      "title": "Nature Hike",
+      "description": "Exploring serene trails and enjoying fresh air.",
+      "tag": "Nature",
+      "date": "2025-07-20",
+      "location": "Oslo",
+      "imageUrl": "https://raw.githubusercontent.com/Suzan183/MemoryShare-img/f21a780d6f2d2f62c57865550298cb96b59c4428/3.jpg",
+      "lat": 59.9139,
+      "lng": 10.7522
+    },
+    {
+      "id": "4",
+      "title": "Work Conference",
+      "description": "Attending an international tech conference.",
+      "tag": "Work",
+      "date": "2025-06-15",
+      "location": "Berlin",
+      "imageUrl": "https://raw.githubusercontent.com/Suzan183/MemoryShare-img/f21a780d6f2d2f62c57865550298cb96b59c4428/4.jpg",
+      "lat": 52.52,
+      "lng": 13.405
+    },
+    {
+      "id": "5",
+      "title": "Beach Vacation",
+      "description": "Relaxing by the beach and enjoying the sunset.",
+      "tag": "Vacation",
+      "date": "2025-05-10",
+      "location": "Malibu",
+      "imageUrl": "https://raw.githubusercontent.com/Suzan183/MemoryShare-img/f21a780d6f2d2f62c57865550298cb96b59c4428/5.jpg",
+      "lat": 34.0259,
+      "lng": -118.7798
+    }
+  ],
+  "tags": [
+    {
+      "id": "2",
+      "name": "Friends",
+      "color": "#145e34"
+    },
+    {
+      "id": "3",
+      "name": "Vacation",
+      "color": "#E67E22"
+    },
+    {
+      "id": "4",
+      "name": "Work",
+      "color": "#8E44AD"
+    },
+    {
+      "id": "5",
+      "name": "Nature",
+      "color": "#C0392B"
+    },
+    {
+      "id": "258a",
+      "name": "Family",
+      "color": "#1a3bff"
+    }
+  ]
+}
